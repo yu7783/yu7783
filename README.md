@@ -2,7 +2,7 @@
 
 **Technical Developer | High school student in Osaka, Japan.**
 I build practical tools to solve daily inconveniences. 
-I used Gemini to build tools.
+I used Gemini, Deepseek, Cline, Google Antigravity to build tools.
 
 ---
 
