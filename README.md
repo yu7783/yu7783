@@ -13,8 +13,16 @@ I used Gemini, Deepseek, Cline, Google Antigravity to build tools.
   - [Scratch Profile](https://scratch.mit.edu/users/MIRUNNYK/)
 
 ### 💻 Develop Environment
-- **Laptop**: Ryzen5 5625U 16GB Windows
+
+- **Main Desktop**:
+  - **CPU**: AMD Ryzen 7 5700X (8C/16T)
+  - **RAM**: 32GB DDR4-3200 (Crucial 8GB×2 + SiliconPower 8GB×2, JEDEC 3200MT/s, Fabric 1:1, VDDCR_SOC=1.0V)
+  - **GPU**: NVIDIA GeForce GTX 1660 Super (6GB VRAM)
+  - **Storage**: 1TB SATA SSD + Intel Optane 16GB (Pagefile) + Intel Optane 16GB (TEMP)
+  - **Motherboard**: ASRock B550M Pro RS
+- **Laptop**: Ryzen 5 5625U / 16GB RAM (Windows)
 - **Smartphone**: Google Pixel 10 (Obsidian)
+
 
 ### 🛠 MY Project on Scratch
 - **[scAI](https://scratch.mit.edu/projects/1242506903/)**:A search-based chat AI that runs entirely on Scratch
